@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulaire d'inscription aux sorties EcoCamp Tunisie et coordonnées de contact.">
+  <title>EcoCamp Tunisie — Inscription &amp; Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+   <script src="script.js"></script>
+</head>
+<body>
+  <header class="entete-site">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo EcoCamp Tunisie" class="logo-img">
+        <span>EcoCamp <strong>Tunisie</strong></span>
+      </a>
+      <button type="button" id="btnMenu" class="btn-menu-mobile" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Navigation principale">
+        <ul id="menuListe" class="menu-navigation">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banniere-page">
+      <div class="conteneur">
+        <h1>Inscription &amp; Contact</h1>
+        <p>Inscrivez-vous en quelques instants à votre prochaine sortie nature ou contactez notre équipe.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Nos coordonnées</h2>
+          <p>Notre équipe répond à toutes vos questions du lundi au samedi.</p>
+        </div>
+
+        <div class="grille-trois bloc-coordonnees">
+          <div class="carte-simple">
+            <i class="fa-solid fa-envelope icone-accent" aria-hidden="true"></i>
+            <h3>E-mail</h3>
+            <p><a href="mailto:contact@ecocamptunisie.tn">contact@ecocamptunisie.tn</a></p>
+          </div>
+          <div class="carte-simple">
+            <i class="fa-solid fa-phone icone-accent" aria-hidden="true"></i>
+            <h3>Téléphone</h3>
+            <p><a href="tel:+21671234567">+216 71 234 567</a></p>
+          </div>
+          <div class="carte-simple">
+            <i class="fa-solid fa-clock icone-accent" aria-hidden="true"></i>
+            <h3>Horaires</h3>
+            <p>Lundi – Samedi : 08h30 à 18h00</p>
+          </div>
+        </div>
+        <div class="bloc-formulaire">
+          <h2>Formulaire d’inscription</h2>
+          <p class="note-formulaire">Complétez tous les champs ci-dessous : chaque saisie valide est ajoutée automatiquement au tableau des participants.</p>
+
+          <form id="formContact" novalidate>
+            <div class="grille-form">
+              <div class="groupe-champ">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" required placeholder="Ex. Ben Salah">
+                <span class="erreur" id="erreurNom"></span>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="prenom">Prénom *</label>
+                <input type="text" id="prenom" name="prenom" required placeholder="Ex. Amira">
+                <span class="erreur" id="erreurPrenom"></span>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="email">Adresse e-mail *</label>
+                <input type="email" id="email" name="email" required placeholder="exemple@site.com">
+                <span class="erreur" id="erreurEmail"></span>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="telephone">Téléphone (8 chiffres) *</label>
+                <input type="tel" id="telephone" name="telephone" required placeholder="Ex. 55123456">
+                <span class="erreur" id="erreurTelephone"></span>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="dateNaissance">Date de naissance *</label>
+                <input type="date" id="dateNaissance" name="dateNaissance" required>
+                <span class="erreur" id="erreurDate"></span>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="participants">Nombre de participants *</label>
+                <input type="number" id="participants" name="participants" min="1" max="10" value="1" required placeholder="1 à 10">
+                <span class="erreur" id="erreurParticipants"></span>
+              </div>
+            </div>
+
+            <div class="groupe-champ">
+              <label for="circuit">Circuit souhaité *</label>
+              <select id="circuit" name="circuit" required>
+                <option value="Aïn Draham — Kroumirie">Aïn Draham — Kroumirie (145 DT)</option>
+                <option value="Sahara — Douz &amp; Ksar Ghilane">Sahara — Douz &amp; Ksar Ghilane (260 DT)</option>
+                <option value="Korbous — Cap Bon">Korbous — Cap Bon (130 DT)</option>
+                <option value="Parc National d'Ichkeul">Parc National d’Ichkeul (85 DT)</option>
+                <option value="Jebel Zaghouan">Jebel Zaghouan (110 DT)</option>
+                <option value="Tabarka — Aiguilles &amp; Pinèdes">Tabarka — Aiguilles &amp; Pinèdes (165 DT)</option>
+              </select>
+            </div>
+
+            <fieldset id="groupeGenre" class="groupe-options">
+              <legend>Genre (répartition des tentes) *</legend>
+              <div class="options-ligne">
+                <label for="genreFemme" class="etiquette-option">
+                  <input type="radio" id="genreFemme" name="genre" value="Femme"> Femme
+                </label>
+                <label for="genreHomme" class="etiquette-option">
+                  <input type="radio" id="genreHomme" name="genre" value="Homme"> Homme
+                </label>
+              </div>
+              <span class="erreur" id="erreurGenre"></span>
+            </fieldset>
+
+            <fieldset id="groupeInterets" class="groupe-options">
+              <legend>Centres d’intérêt (au moins 1 choix) *</legend>
+              <div class="options-ligne">
+                <label for="interetMontagne" class="etiquette-option">
+                  <input type="checkbox" id="interetMontagne" name="interets" value="Montagne"> Montagne
+                </label>
+                <label for="interetDesert" class="etiquette-option">
+                  <input type="checkbox" id="interetDesert" name="interets" value="Désert"> Désert
+                </label>
+                <label for="interetMer" class="etiquette-option">
+                  <input type="checkbox" id="interetMer" name="interets" value="Mer"> Mer
+                </label>
+                <label for="interetPhoto" class="etiquette-option">
+                  <input type="checkbox" id="interetPhoto" name="interets" value="Photographie"> Photographie
+                </label>
+              </div>
+              <span class="erreur" id="erreurInterets"></span>
+            </fieldset>
+
+            <div class="groupe-champ">
+              <label for="message">Message (10 à 300 caractères) *</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Indiquez votre niveau de marche, vos besoins ou vos questions..."></textarea>
+              <span class="erreur" id="erreurMessage"></span>
+            </div>
+
+            <div class="actions-form">
+              <button type="submit" class="btn btn-principal">Valider mon inscription</button>
+              <span id="messageSucces" class="message-succes"></span>
+            </div>
+          </form>
+        </div>
+        <div class="bloc-resultats">
+          <h2>Participants inscrits</h2>
+          <p class="note-formulaire">Les données validées apparaissent instantanément ci-dessous.</p>
+          <div class="tableau-conteneur">
+            <table id="tableResultats" class="tableau-donnees">
+              <thead>
+                <tr>
+                  <th>Nom & Prénom</th>
+                  <th>E-mail</th>
+                  <th>Téléphone</th>
+                  <th>Date de naissance</th>
+                  <th>Pers.</th>
+                  <th>Circuit</th>
+                  <th>Genre</th>
+                  <th>Intérêts</th>
+                  <th>Message</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="corpsTableau">
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur pied-grille">
+      <div class="pied-colonne">
+        <h3>EcoCamp Tunisie</h3>
+        <p>Plateforme tunisienne d’écotourisme, de randonnées guidées et de bivouacs responsables.</p>
+      </div>
+      <div class="pied-colonne">
+        <h3>Navigation</h3>
+        <ul class="pied-liens">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+      <div class="pied-colonne">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenue Habib Bourguiba, Tunis</p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@ecocamptunisie.tn">contact@ecocamptunisie.tn</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+21671234567">+216 71 234 567</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

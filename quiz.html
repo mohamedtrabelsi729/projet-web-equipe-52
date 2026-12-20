@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini-quiz EcoCamp Tunisie : découvrez quelle destination nature en Tunisie est faite pour vous.">
+  <title>EcoCamp Tunisie — Quiz Destination</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="entete-site">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo EcoCamp Tunisie" class="logo-img">
+        <span>EcoCamp <strong>Tunisie</strong></span>
+      </a>
+      <button type="button" id="btnMenu" class="btn-menu-mobile" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Navigation principale">
+        <ul id="menuListe" class="menu-navigation">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="banniere-page">
+      <div class="conteneur">
+        <h1>Quelle destination EcoCamp est faite pour vous ?</h1>
+        <p>Répondez à ces 4 questions rapides pour trouver votre prochain bivouac en Tunisie.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur">
+        <div class="bloc-formulaire">
+          <h2>Votre profil d’explorateur</h2>
+          <p class="note-formulaire">Choisissez une réponse par question puis cliquez sur le bouton pour découvrir notre recommandation.</p>
+
+          <form id="formQuiz" novalidate>
+            <fieldset class="groupe-options question-quiz">
+              <legend>1. Quel décor vous fait le plus rêver ce week-end ?</legend>
+              <div class="options-colonne">
+                <label for="q1a" class="etiquette-option">
+                  <input type="radio" id="q1a" name="q1" value="foret"> Des forêts fraîches, des sentiers boisés et de la brume matinale
+                </label>
+                <label for="q1b" class="etiquette-option">
+                  <input type="radio" id="q1b" name="q1" value="desert"> Des dunes dorées à perte de vue et un ciel étoilé silencieux
+                </label>
+                <label for="q1c" class="etiquette-option">
+                  <input type="radio" id="q1c" name="q1" value="mer"> Des falaises face à la mer turquoise et des criques sauvages
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="groupe-options question-quiz">
+              <legend>2. Quel rythme de marche préférez-vous ?</legend>
+              <div class="options-colonne">
+                <label for="q2a" class="etiquette-option">
+                  <input type="radio" id="q2a" name="q2" value="foret"> Une belle randonnée active entre 10 et 15 km
+                </label>
+                <label for="q2b" class="etiquette-option">
+                  <input type="radio" id="q2b" name="q2" value="desert"> Une marche lente au lever et au coucher du soleil
+                </label>
+                <label for="q2c" class="etiquette-option">
+                  <input type="radio" id="q2c" name="q2" value="mer"> Une balade accessible avec plusieurs pauses baignade
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="groupe-options question-quiz">
+              <legend>3. Quel moment du bivouac attendez-vous le plus ?</legend>
+              <div class="options-colonne">
+                <label for="q3a" class="etiquette-option">
+                  <input type="radio" id="q3a" name="q3" value="foret"> Le réveil au chant des oiseaux sous les chênes
+                </label>
+                <label for="q3b" class="etiquette-option">
+                  <input type="radio" id="q3b" name="q3" value="desert"> Le pain de sable chaud et l’observation des constellations
+                </label>
+                <label for="q3c" class="etiquette-option">
+                  <input type="radio" id="q3c" name="q3" value="mer"> Le coucher de soleil face aux vagues et les sources chaudes
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="groupe-options question-quiz">
+              <legend>4. Combien de temps souhaitez-vous partir ?</legend>
+              <div class="options-colonne">
+                <label for="q4a" class="etiquette-option">
+                  <input type="radio" id="q4a" name="q4" value="foret"> Un week-end complet (2 jours / 1 nuit)
+                </label>
+                <label for="q4b" class="etiquette-option">
+                  <input type="radio" id="q4b" name="q4" value="desert"> Une vraie échappée de 3 jours vers le Sud
+                </label>
+                <label for="q4c" class="etiquette-option">
+                  <input type="radio" id="q4c" name="q4" value="mer"> Une escapade proche de Tunis le temps d’un week-end
+                </label>
+              </div>
+            </fieldset>
+
+            <span class="erreur" id="erreurQuiz"></span>
+
+            <div class="actions-form">
+              <button type="submit" class="btn btn-principal">Découvrir ma destination</button>
+              <button type="button" id="btnReinitialiserQuiz" class="btn btn-contour">Recommencer</button>
+            </div>
+          </form>
+
+          <div id="resultatQuiz" class="resultat-quiz cache">
+            <h3 id="titreResultatQuiz">Votre destination idéale</h3>
+            <p id="texteResultatQuiz"></p>
+            <a href="contact.html" class="btn btn-secondaire">Réserver ce circuit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur pied-grille">
+      <div class="pied-colonne">
+        <h3>EcoCamp Tunisie</h3>
+        <p>Plateforme tunisienne d’écotourisme, de randonnées guidées et de bivouacs responsables.</p>
+      </div>
+      <div class="pied-colonne">
+        <h3>Navigation</h3>
+        <ul class="pied-liens">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+      <div class="pied-colonne">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenue Habib Bourguiba, Tunis</p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@ecocamptunisie.tn">contact@ecocamptunisie.tn</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+21671234567">+216 71 234 567</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

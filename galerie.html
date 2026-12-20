@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galerie photos, vidéo de randonnée et carte du point de départ EcoCamp Tunisie.">
+  <title>EcoCamp Tunisie — Galerie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+   <script src="script.js"></script>
+</head>
+<body>
+  <header class="entete-site">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo EcoCamp Tunisie" class="logo-img">
+        <span>EcoCamp <strong>Tunisie</strong></span>
+      </a>
+      <button type="button" id="btnMenu" class="btn-menu-mobile" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Navigation principale">
+        <ul id="menuListe" class="menu-navigation">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banniere-page">
+      <div class="conteneur">
+        <h1>Galerie & Immersion</h1>
+        <p>Quelques instants capturés lors de nos randonnées, bivouacs étoilés et haltes au bord de l’eau.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Nos plus beaux paysages</h2>
+          <p>Cliquez sur nos circuits pour vivre ces décors en vrai dès le prochain week-end.</p>
+        </div>
+
+        <div class="grille-galerie">
+          <figure class="element-galerie">
+            <img src="ain-draham.jpg" alt="Sentier forestier dans les montagnes d'Aïn Draham">
+            <figcaption>Randonnée sous les chênes d’Aïn Draham</figcaption>
+          </figure>
+
+          <figure class="element-galerie">
+            <img src="sahara-douz.jpg" alt="Dunes de sable doré dans le Sahara tunisien au coucher du soleil">
+            <figcaption>Coucher de soleil sur les dunes de Douz</figcaption>
+          </figure>
+
+          <figure class="element-galerie">
+            <img src="zaghouan.jpg" alt="Crêtes montagneuses et sommets du Jebel Zaghouan">
+            <figcaption>Ascension matinale sur les crêtes de Zaghouan</figcaption>
+          </figure>
+
+          <figure class="element-galerie">
+            <img src="korbous.jpg" alt="Eau turquoise et falaises du Cap Bon à Korbous">
+            <figcaption>Pause baignade dans les criques de Korbous</figcaption>
+          </figure>
+
+          <figure class="element-galerie">
+            <img src="ichkeul.jpg" alt="Lac naturel et oiseaux migrateurs du Parc National d'Ichkeul">
+            <figcaption>Lever du jour au Parc National d’Ichkeul</figcaption>
+          </figure>
+
+          <figure class="element-galerie">
+            <img src="campement-nuit.jpg" alt="Tentes éclairées sous un ciel étoilé en bivouac">
+            <figcaption>Veillée conviviale et bivouac sous les étoiles</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Vidéo & Point de départ</h2>
+          <p>Découvrez l’ambiance d’une sortie nature et localisez notre point de rendez-vous à Tunis.</p>
+        </div>
+        <div class="grille-medias">
+          <div class="carte-media">
+            <h3>Ambiance nature et randonnée</h3>
+            <div class="cadre-iframe">
+              <iframe src="https://www.youtube.com/embed/LXb3EKWsInQ" title="Vidéo découverte nature et randonnée en plein air" loading="lazy" allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div class="carte-media">
+            <h3>Point de rendez-vous — Tunis Centre</h3>
+            <div class="cadre-iframe">
+              <iframe src="https://maps.google.com/maps?q=Avenue+Habib+Bourguiba,+Tunis,+Tunisie&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="Carte Google Maps du point de départ EcoCamp Tunisie à Tunis" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur pied-grille">
+      <div class="pied-colonne">
+        <h3>EcoCamp Tunisie</h3>
+        <p>Plateforme tunisienne d’écotourisme, de randonnées guidées et de bivouacs responsables.</p>
+      </div>
+      <div class="pied-colonne">
+        <h3>Navigation</h3>
+        <ul class="pied-liens">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+      <div class="pied-colonne">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenue Habib Bourguiba, Tunis</p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@ecocamptunisie.tn">contact@ecocamptunisie.tn</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+21671234567">+216 71 234 567</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

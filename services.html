@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catalogue des circuits de randonnée et bivouacs EcoCamp Tunisie avec tarifs en DT et prochaines dates.">
+  <title>EcoCamp Tunisie — Circuits &amp; Tarifs</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete-site">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo EcoCamp Tunisie" class="logo-img">
+        <span>EcoCamp <strong>Tunisie</strong></span>
+      </a>
+      <button type="button" id="btnMenu" class="btn-menu-mobile" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Navigation principale">
+        <ul id="menuListe" class="menu-navigation">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits & Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banniere-page">
+      <div class="conteneur">
+        <h1>Nos circuits & tarifs</h1>
+        <p>Forêts du Nord-Ouest, dunes du Sahara, falaises du Cap Bon et parcs nationaux : choisissez votre aventure.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Catalogue des sorties</h2>
+          <p>Chaque forfait inclut le transport aller-retour depuis Tunis, le guide certifié, le matériel de campement et le dîner local.</p>
+        </div>
+
+        <div class="grille-trois">
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="ain-draham.jpg" alt="Forêt dense de chênes-lièges dans les montagnes d'Aïn Draham">
+              <span class="badge-prix">145 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Aïn Draham — Kroumirie</h3>
+              <p>Randonnée de 14 km entre cascades, forêts brumeuses et clairières. Nuit en bivouac sous les chênes.</p>
+              <ul class="infos-circuit">
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> 2 jours / 1 nuit</li>
+                <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Modéré</li>
+              </ul>
+              <a href="contact.html" class="btn btn-principal btn-bloc">S’inscrire</a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="sahara-douz.jpg" alt="Dunes dorées du Sahara tunisien à Douz au crépuscule">
+              <span class="badge-prix">260 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Sahara — Douz & Ksar Ghilane</h3>
+              <p>Expédition douce au cœur du Grand Erg, cuisson du pain de sable et observation des étoiles.</p>
+              <ul class="infos-circuit">
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> 3 jours / 2 nuits</li>
+                <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Accessible</li>
+              </ul>
+              <a href="contact.html" class="btn btn-principal btn-bloc">S’inscrire</a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="korbous.jpg" alt="Criques rocheuses et mer turquoise près de Korbous">
+              <span class="badge-prix">130 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Korbous — Cap Bon</h3>
+              <p>Sentier panoramique sur les falaises maritimes, baignade en crique et détente aux sources thermales.</p>
+              <ul class="infos-circuit">
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> 2 jours / 1 nuit</li>
+                <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Facile</li>
+              </ul>
+              <a href="contact.html" class="btn btn-principal btn-bloc">S’inscrire</a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="ichkeul.jpg" alt="Lac naturel et reliefs du Parc National d'Ichkeul">
+              <span class="badge-prix">85 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Parc National d’Ichkeul</h3>
+              <p>Journée découverte du lac classé UNESCO, observation des oiseaux migrateurs et balade sur le Jebel.</p>
+              <ul class="infos-circuit">
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> 1 journée</li>
+                <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Facile</li>
+              </ul>
+              <a href="contact.html" class="btn btn-principal btn-bloc">S’inscrire</a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="zaghouan.jpg" alt="Crêtes montagneuses et sentiers escarpés du Jebel Zaghouan">
+              <span class="badge-prix">110 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Jebel Zaghouan</h3>
+              <p>Ascension sportive vers les crêtes de Zaghouan, passage par le Temple des Eaux et les villages perchés.</p>
+              <ul class="infos-circuit">
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> 1 journée</li>
+                <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Sportif</li>
+              </ul>
+              <a href="contact.html" class="btn btn-principal btn-bloc">S’inscrire</a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="campement-nuit.jpg" alt="Tentes de bivouac éclairées sous les étoiles près de Tabarka">
+              <span class="badge-prix">165 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Tabarka — Aiguilles &amp; Pinèdes</h3>
+              <p>Week-end entre forêt de pins maritimes et littoral sauvage, avec sortie kayak et veillée acoustique.</p>
+              <ul class="infos-circuit">
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> 2 jours / 1 nuit</li>
+                <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Modéré</li>
+              </ul>
+              <a href="contact.html" class="btn btn-principal btn-bloc">S’inscrire</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Calendrier &amp; grille tarifaire</h2>
+          <p>Réduction étudiante de 15 % sur présentation de la carte universitaire.</p>
+        </div>
+        <div class="tableau-conteneur">
+          <table class="tableau-donnees">
+            <thead>
+              <tr>
+                <th>Destination</th>
+                <th>Durée</th>
+                <th>Niveau</th>
+                <th>Prochaine date</th>
+                <th>Tarif (DT)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Aïn Draham — Kroumirie</td>
+                <td>2 jours / 1 nuit</td>
+                <td>Modéré</td>
+                <td>18 – 19 Avril 2026</td>
+                <td>145 DT</td>
+              </tr>
+              <tr>
+                <td>Sahara — Douz &amp; Ksar Ghilane</td>
+                <td>3 jours / 2 nuits</td>
+                <td>Accessible</td>
+                <td>01 – 03 Mai 2026</td>
+                <td>260 DT</td>
+              </tr>
+              <tr>
+                <td>Korbous — Cap Bon</td>
+                <td>2 jours / 1 nuit</td>
+                <td>Facile</td>
+                <td>09 – 10 Mai 2026</td>
+                <td>130 DT</td>
+              </tr>
+              <tr>
+                <td>Parc National d’Ichkeul</td>
+                <td>1 journée</td>
+                <td>Facile</td>
+                <td>17 Mai 2026</td>
+                <td>85 DT</td>
+              </tr>
+              <tr>
+                <td>Jebel Zaghouan</td>
+                <td>1 journée</td>
+                <td>Sportif</td>
+                <td>24 Mai 2026</td>
+                <td>110 DT</td>
+              </tr>
+              <tr>
+                <td>Tabarka — Aiguilles &amp; Pinèdes</td>
+                <td>2 jours / 1 nuit</td>
+                <td>Modéré</td>
+                <td>30 – 31 Mai 2026</td>
+                <td>165 DT</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur pied-grille">
+      <div class="pied-colonne">
+        <h3>EcoCamp Tunisie</h3>
+        <p>Plateforme tunisienne d’écotourisme, de randonnées guidées et de bivouacs responsables.</p>
+      </div>
+      <div class="pied-colonne">
+        <h3>Navigation</h3>
+        <ul class="pied-liens">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+      <div class="pied-colonne">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenue Habib Bourguiba, Tunis</p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@ecocamptunisie.tn">contact@ecocamptunisie.tn</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+21671234567">+216 71 234 567</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

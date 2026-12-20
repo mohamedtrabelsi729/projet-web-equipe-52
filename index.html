@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EcoCamp Tunisie : écotourisme, randonnées guidées et bivouacs responsables en Tunisie.">
+  <title>EcoCamp Tunisie — Accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+   <script src="script.js"></script>
+</head>
+<body>
+  <header class="entete-site">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo EcoCamp Tunisie" class="logo-img">
+        <span>EcoCamp <strong>Tunisie</strong></span>
+      </a>
+      <button type="button" id="btnMenu" class="btn-menu-mobile" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Navigation principale">
+        <ul id="menuListe" class="menu-navigation">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits & Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banniere-hero">
+      <div class="conteneur banniere-contenu">
+        <span class="badge-hero">Écotourisme 100 % tunisien</span>
+        <h1>Explorez la Tunisie sauvage, dormez sous les étoiles</h1>
+        <p>Des forêts d’Aïn Draham aux dunes dorées de Douz, vivez des randonnées encadrées et des bivouacs zéro déchet en petits groupes.</p>
+        <div class="banniere-actions">
+          <a href="#circuits" class="btn btn-principal">Découvrir nos circuits</a>
+          <a href="contact.html" class="btn btn-secondaire">S’inscrire à une sortie</a>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Nos 3 valeurs clés</h2>
+          <p>Un tourisme lent, sécurisé et respectueux de chaque paysage traversé.</p>
+        </div>
+        <div class="grille-trois">
+          <article class="carte-simple">
+            <i class="fa-solid fa-leaf icone-accent" aria-hidden="true"></i>
+            <h3>Zéro déchet</h3>
+            <p>Tri complet sur chaque bivouac, éclairage solaire et respect strict de la faune et de la flore tunisiennes.</p>
+          </article>
+          <article class="carte-simple">
+            <i class="fa-solid fa-compass icone-accent" aria-hidden="true"></i>
+            <h3>Guides locaux certifiés</h3>
+            <p>Des accompagnateurs natifs des régions visitées, formés aux premiers secours et passionnés de nature.</p>
+          </article>
+          <article class="carte-simple">
+            <i class="fa-solid fa-hand-holding-heart icone-accent" aria-hidden="true"></i>
+            <h3>Économie solidaire</h3>
+            <p>Nos repas traditionnels et notre logistique soutiennent directement les familles et artisans des villages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="circuits" class="section section-alt">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2>Nos 3 circuits phares</h2>
+          <p>Des week-ends accessibles aux débutants comme aux marcheurs réguliers.</p>
+        </div>
+        <div class="grille-trois">
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="ain-draham.jpg" alt="Sentier forestier brumeux dans les chênes d'Aïn Draham">
+              <span class="badge-prix">145 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Aïn Draham — Kroumirie</h3>
+              <p>Deux jours entre forêts de chênes-lièges, cascades et bivouac boisé au cœur du Nord-Ouest.</p>
+              <a href="services.html" class="lien-suite">Voir le programme <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="sahara-douz.jpg" alt="Dunes dorées du Sahara tunisien à Douz au coucher du soleil">
+              <span class="badge-prix">260 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Sahara — Douz</h3>
+              <p>Traversée douce des dunes, cuisson du pain de sable et soirée d’observation des étoiles.</p>
+              <a href="services.html" class="lien-suite">Voir le programme <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="carte-circuit">
+            <div class="carte-media-haut">
+              <img src="korbous.jpg" alt="Crique aux eaux turquoise sur la côte de Korbous au Cap Bon">
+              <span class="badge-prix">130 DT</span>
+            </div>
+            <div class="carte-corps">
+              <h3>Korbous — Cap Bon</h3>
+              <p>Randonnée sur les falaises maritimes, halte aux sources thermales naturelles et campement côtier.</p>
+              <a href="services.html" class="lien-suite">Voir le programme <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="statistiques" class="section section-sombre">
+      <div class="conteneur">
+        <div class="entete-section entete-clair">
+          <h2>EcoCamp Tunisie en chiffres</h2>
+          <p>Une communauté grandissante d’amoureux du plein air à travers tout le pays.</p>
+        </div>
+        <div class="grille-compteurs">
+          <div class="bloc-compteur">
+            <i class="fa-solid fa-person-hiking" aria-hidden="true"></i>
+            <span id="compteur1" class="chiffre-compteur" data-cible="1250">0</span>
+            <p>Randonneurs accompagnés</p>
+          </div>
+          <div class="bloc-compteur">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            <span id="compteur2" class="chiffre-compteur" data-cible="28">0</span>
+            <p>Circuits balisés</p>
+          </div>
+          <div class="bloc-compteur">
+            <i class="fa-solid fa-user-shield" aria-hidden="true"></i>
+            <span id="compteur3" class="chiffre-compteur" data-cible="16">0</span>
+            <p>Guides certifiés</p>
+          </div>
+          <div class="bloc-compteur">
+            <i class="fa-solid fa-recycle" aria-hidden="true"></i>
+            <span id="compteur4" class="chiffre-compteur" data-cible="100">0</span>
+            <p>% Sorties zéro déchet</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur bloc-cta">
+        <h2>Prêt pour votre prochaine escapade ?</h2>
+        <p>Trouvez votre destination idéale avec notre quiz de 4 questions, parcourez nos photos ou réservez directement votre place.</p>
+        <div class="banniere-actions">
+          <a href="quiz.html" class="btn btn-principal">Faire le quiz</a>
+          <a href="galerie.html" class="btn btn-contour">Voir la galerie</a>
+          <a href="apropos.html" class="btn btn-contour">Découvrir l’équipe</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur pied-grille">
+      <div class="pied-colonne">
+        <h3>EcoCamp Tunisie</h3>
+        <p>Plateforme tunisienne d’écotourisme, de randonnées guidées et de bivouacs responsables.</p>
+      </div>
+      <div class="pied-colonne">
+        <h3>Navigation</h3>
+        <ul class="pied-liens">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Circuits &amp; Tarifs</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Inscription</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+      <div class="pied-colonne">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenue Habib Bourguiba, Tunis</p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@ecocamptunisie.tn">contact@ecocamptunisie.tn</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+21671234567">+216 71 234 567</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
