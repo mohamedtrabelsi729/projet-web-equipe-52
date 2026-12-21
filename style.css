@@ -202,7 +202,7 @@ nav a:focus::after {
   color: var(--couleur-blanche);
   background-image:
     linear-gradient(rgba(27, 67, 50, 0.72), rgba(27, 67, 50, 0.52)),
-    url("../images/banniere-hero.jpg");
+    url("banniere-hero.jpg");
   background-size: cover;
   background-position: center;
   padding: 5rem 0;
