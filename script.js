@@ -32,6 +32,10 @@ function verifierNom() {
   const erreurNom = document.getElementById("erreurNom");
   const erreurPrenom = document.getElementById("erreurPrenom");
 
+  if (!champNom || !champPrenom || !erreurNom || !erreurPrenom) {
+    return false;
+  }
+
   const valeurNom = champNom.value.trim();
   const valeurPrenom = champPrenom.value.trim();
   const motifLettres = /^[A-Za-zÀ-ÖØ-öø-ÿ\s-]+$/;
@@ -64,6 +68,11 @@ function verifierNom() {
 function verifierEmail() {
   const champEmail = document.getElementById("email");
   const erreurEmail = document.getElementById("erreurEmail");
+
+  if (!champEmail || !erreurEmail) {
+    return false;
+  }
+
   const email = champEmail.value.trim();
 
   const posArobase = email.indexOf("@");
@@ -89,6 +98,11 @@ function verifierEmail() {
 function verifierTelephone() {
   const champTel = document.getElementById("telephone");
   const erreurTel = document.getElementById("erreurTelephone");
+
+  if (!champTel || !erreurTel) {
+    return false;
+  }
+
   const tel = champTel.value.trim();
   const motifHuitChiffres = /^[0-9]{8}$/;
 
@@ -107,6 +121,11 @@ function verifierTelephone() {
 function verifierDate() {
   const champDate = document.getElementById("dateNaissance");
   const erreurDate = document.getElementById("erreurDate");
+
+  if (!champDate || !erreurDate) {
+    return false;
+  }
+
   const valeur = champDate.value;
 
   if (valeur === "") {
@@ -136,6 +155,10 @@ function verifierGenre() {
   const erreurGenre = document.getElementById("erreurGenre");
   const groupeGenre = document.getElementById("groupeGenre");
 
+  if (!erreurGenre || !groupeGenre) {
+    return false;
+  }
+
   for (let i = 0; i < choixGenre.length; i++) {
     if (choixGenre[i].checked) {
       erreurGenre.textContent = "";
@@ -155,6 +178,10 @@ function verifierInterets() {
   const erreurInterets = document.getElementById("erreurInterets");
   const groupeInterets = document.getElementById("groupeInterets");
 
+  if (!erreurInterets || !groupeInterets) {
+    return false;
+  }
+
   for (let i = 0; i < casesInterets.length; i++) {
     if (casesInterets[i].checked) {
       erreurInterets.textContent = "";
@@ -172,6 +199,11 @@ function verifierInterets() {
 function verifierMessage() {
   const champMessage = document.getElementById("message");
   const erreurMessage = document.getElementById("erreurMessage");
+
+  if (!champMessage || !erreurMessage) {
+    return false;
+  }
+
   const texte = champMessage.value.trim();
 
   if (texte.length < 10 || texte.length > 300) {
@@ -190,20 +222,32 @@ function validerFormulaire(event) {
   event.preventDefault();
 
   const messageSucces = document.getElementById("messageSucces");
+
+  // On lance tous les contrôles pour afficher toutes les erreurs.
+  const nomValide = verifierNom();
+  const emailValide = verifierEmail();
+  const telephoneValide = verifierTelephone();
+  const dateValide = verifierDate();
+  const genreValide = verifierGenre();
+  const interetsValides = verifierInterets();
+  const messageValide = verifierMessage();
+
   const toutEstValide =
-    verifierNom() &
-    verifierEmail() &
-    verifierTelephone() &
-    verifierDate() &
-    verifierGenre() &
-    verifierInterets() &
-    verifierMessage();
+    nomValide &&
+    emailValide &&
+    telephoneValide &&
+    dateValide &&
+    genreValide &&
+    interetsValides &&
+    messageValide;
 
   if (toutEstValide) {
     afficherDansTableau();
     viderFormulaire();
-    messageSucces.textContent = "Inscription enregistrée avec succès dans le tableau ci-dessous.";
-  } else {
+    if (messageSucces) {
+      messageSucces.textContent = "Inscription enregistrée avec succès dans le tableau ci-dessous.";
+    }
+  } else if (messageSucces) {
     messageSucces.textContent = "";
   }
 }
@@ -211,14 +255,28 @@ function validerFormulaire(event) {
 
 function afficherDansTableau() {
   const corpsTableau = document.getElementById("corpsTableau");
-  const nom = document.getElementById("nom").value.trim();
-  const prenom = document.getElementById("prenom").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const telephone = document.getElementById("telephone").value.trim();
-  const dateNaissance = document.getElementById("dateNaissance").value;
-  const participants = document.getElementById("participants").value || "1";
-  const circuit = document.getElementById("circuit").value;
-  const message = document.getElementById("message").value.trim();
+  const champNom = document.getElementById("nom");
+  const champPrenom = document.getElementById("prenom");
+  const champEmail = document.getElementById("email");
+  const champTelephone = document.getElementById("telephone");
+  const champDate = document.getElementById("dateNaissance");
+  const champParticipants = document.getElementById("participants");
+  const champCircuit = document.getElementById("circuit");
+  const champMessage = document.getElementById("message");
+
+  if (!corpsTableau || !champNom || !champPrenom || !champEmail || !champTelephone ||
+      !champDate || !champParticipants || !champCircuit || !champMessage) {
+    return;
+  }
+
+  const nom = champNom.value.trim();
+  const prenom = champPrenom.value.trim();
+  const email = champEmail.value.trim();
+  const telephone = champTelephone.value.trim();
+  const dateNaissance = champDate.value;
+  const participants = champParticipants.value || "1";
+  const circuit = champCircuit.value;
+  const message = champMessage.value.trim();
 
   let genreSelectionne = "";
   const choixGenre = document.getElementsByName("genre");
@@ -258,6 +316,9 @@ function afficherDansTableau() {
 
 
 function viderFormulaire() {
+  if (!formulaire) {
+    return;
+  }
   formulaire.reset();
 
   const idsChamps = [
@@ -300,19 +361,31 @@ function viderFormulaire() {
 
 function supprimerLigne(event) {
   const bouton = event.currentTarget;
-  const ligne = bouton.parentNode.parentNode;
-  ligne.remove();
+  const ligne = bouton.closest("tr");
+  if (ligne) {
+    ligne.remove();
+  }
 }
 
 
 if (formulaire) {
   formulaire.addEventListener("submit", validerFormulaire);
-  document.getElementById("nom").addEventListener("blur", verifierNom);
-  document.getElementById("prenom").addEventListener("blur", verifierNom);
-  document.getElementById("email").addEventListener("blur", verifierEmail);
-  document.getElementById("telephone").addEventListener("blur", verifierTelephone);
-  document.getElementById("dateNaissance").addEventListener("blur", verifierDate);
-  document.getElementById("message").addEventListener("blur", verifierMessage);
+
+  const champsASurveiller = [
+    ["nom", verifierNom],
+    ["prenom", verifierNom],
+    ["email", verifierEmail],
+    ["telephone", verifierTelephone],
+    ["dateNaissance", verifierDate],
+    ["message", verifierMessage]
+  ];
+
+  for (let i = 0; i < champsASurveiller.length; i++) {
+    const champ = document.getElementById(champsASurveiller[i][0]);
+    if (champ) {
+      champ.addEventListener("blur", champsASurveiller[i][1]);
+    }
+  }
 }
 
 
