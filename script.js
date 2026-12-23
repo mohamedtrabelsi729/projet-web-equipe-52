@@ -223,7 +223,6 @@ function validerFormulaire(event) {
 
   const messageSucces = document.getElementById("messageSucces");
 
-  // On lance tous les contrôles pour afficher toutes les erreurs.
   const nomValide = verifierNom();
   const emailValide = verifierEmail();
   const telephoneValide = verifierTelephone();

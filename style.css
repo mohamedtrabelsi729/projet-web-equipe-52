@@ -51,7 +51,6 @@ a {
   transition: color 0.25s ease, opacity 0.25s ease;
 }
 
-/* Sélecteur de groupe pour tous les titres */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--police-titres);
   color: var(--couleur-principale);
@@ -182,7 +181,6 @@ nav a:focus::after {
   cursor: pointer;
 }
 
-/* 4. Bannière plein écran (Accueil) + Animation @keyframes */
 @keyframes entreeDouce {
   from {
     opacity: 0;
@@ -323,7 +321,6 @@ nav a:focus::after {
   width: 100%;
 }
 
-/* 6. Sections et en-têtes de section */
 .section {
   padding: 4.5rem 0;
 }
@@ -571,7 +568,6 @@ nav a:focus::after {
   font-size: 0.92rem;
 }
 
-/* 10. Galerie photos et médias (iframe) */
 .grille-galerie {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -689,7 +685,6 @@ nav a:focus::after {
   transform: scale(1.04);
 }
 
-/* 12. Formulaire d'inscription et Quiz */
 .bloc-coordonnees {
   margin-bottom: 3rem;
 }
@@ -786,7 +781,6 @@ nav a:focus::after {
   font-size: 0.94rem;
 }
 
-/* Validation visuelle des champs */
 .champ-valide {
   border-color: var(--couleur-succes) !important;
   background-color: #F2FBF5 !important;
@@ -936,7 +930,6 @@ nav a:focus::after {
     padding: 1.6rem;
   }
 
-  /* Tableau tarifaire en fiches empilees sur mobile */
   .tableau-tarifs {
     min-width: 0;
   }
