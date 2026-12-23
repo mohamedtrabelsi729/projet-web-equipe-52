@@ -929,69 +929,6 @@ nav a:focus::after {
   .bloc-resultats {
     padding: 1.6rem;
   }
-
-  .tableau-tarifs {
-    min-width: 0;
-  }
-
-  .tableau-tarifs thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-  }
-
-  .tableau-tarifs,
-  .tableau-tarifs tbody,
-  .tableau-tarifs tr,
-  .tableau-tarifs td {
-    display: block;
-    width: 100%;
-  }
-
-  .tableau-tarifs tr {
-    padding: 1rem 1.1rem;
-    border-bottom: 1px solid var(--couleur-bordure);
-  }
-
-  .tableau-tarifs tbody tr:last-child {
-    border-bottom: none;
-  }
-
-  .tableau-tarifs td {
-    border-bottom: none;
-    padding: 0.2rem 0;
-    text-align: right;
-    overflow-wrap: anywhere;
-  }
-
-  .tableau-tarifs td::before {
-    content: attr(data-label);
-    float: left;
-    margin-right: 1rem;
-    font-weight: 600;
-    color: var(--couleur-principale);
-    text-align: left;
-  }
-
-  .tableau-tarifs td:first-child {
-    font-family: var(--police-titres);
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: var(--couleur-principale);
-    text-align: left;
-    padding-bottom: 0.45rem;
-  }
-
-  .tableau-tarifs td:first-child::before {
-    display: none;
-  }
-
-  .tableau-tarifs td:last-child {
-    font-weight: 700;
-  }
 }
 
 @media (max-width: 480px) {
